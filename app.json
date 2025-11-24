@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "moviesFlix",
+    "slug": "moviesFlix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/logo.png",
+    "scheme": "moviemobileapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/icons/logo.png",
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.movie_mobile_app"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/icons/logo.png"
+    },
+   "plugins": [
+  [
+    "expo-splash-screen",
+    {
+      "image": "./assets/icons/logo.png",
+      "imageWidth": 200,
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    }
+  ]
+],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
